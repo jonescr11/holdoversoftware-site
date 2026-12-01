@@ -225,7 +225,7 @@
             opacity: 0.8;
         }
 
-        .beta-card {
+        .store-card {
             max-width: 440px;
             width: 100%;
             padding: 26px 28px 24px;
@@ -236,7 +236,7 @@
             text-align: center;
         }
 
-        .beta-card .beta-eyebrow {
+        .store-card .store-eyebrow {
             font-size: 0.72rem;
             letter-spacing: 0.12em;
             text-transform: uppercase;
@@ -245,15 +245,17 @@
             margin-bottom: 8px;
         }
 
-        .beta-card .beta-line {
+        .store-card .store-line {
             font-size: 0.95rem;
             color: #c9c9c9;
             margin-bottom: 16px;
             line-height: 1.5;
         }
 
-        .beta-btn {
-            display: inline-block;
+        .store-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
             background: #E8B84B;
             color: #1a1a1a;
             font-size: 1rem;
@@ -264,9 +266,18 @@
             transition: opacity 0.15s;
         }
 
-        .beta-btn:hover { opacity: 0.88; }
+        .store-btn:hover { opacity: 0.88; }
 
-        .beta-card .beta-fine {
+        /* The Apple mark is inline SVG, as on the Poplings page: no extra request, and it
+           takes the button's text color. */
+        .store-btn .apple-logo {
+            width: 17px;
+            height: 21px;
+            flex: 0 0 auto;
+            margin-top: -2px;
+        }
+
+        .store-card .store-fine {
             font-size: 0.78rem;
             color: #8a8a8a;
             margin-top: 12px;
@@ -595,17 +606,21 @@
         <p class="entity-line">A product of CM Collective LLC.</p>
 
         <!--
-          BETA CTA. Public TestFlight link, so anyone can join without an invite.
-          Public links have a tester cap; if it fills, TestFlight shows "no longer accepting
-          testers" and the cap has to be raised in App Store Connect.
+          App Store CTA for the Holdover 1.1 launch. The numeric id is the app's Apple ID,
+          6779287128, in App Store Connect. A "write a review" link, if ever wanted, is the
+          same URL plus ?action=write-review.
         -->
-        <div class="beta-card">
-            <p class="beta-eyebrow">Now in beta</p>
-            <p class="beta-line">Holdover is in testing before it reaches the App Store. If you
-            shoot, I want your criticism while it can still change the app.</p>
-            <a class="beta-btn" href="https://testflight.apple.com/join/UPjxQwJT"
-               rel="noopener">Join the beta on TestFlight</a>
-            <p class="beta-fine">iPhone or iPad, iOS 17 or newer. Open this on your device.</p>
+        <div class="store-card">
+            <p class="store-eyebrow">Free on the App Store</p>
+            <p class="store-line">Holdover is free to download. Holdover Pro, a one-time
+            purchase, adds more rifles, My Loads, Current Conditions, and full DOPE exports.</p>
+            <a class="store-btn" href="https://apps.apple.com/app/id6779287128">
+                <svg class="apple-logo" viewBox="0 0 17 21" aria-hidden="true" focusable="false">
+                    <path d="M14.03 11.1c.01-2.2 1.79-3.26 1.87-3.31-1.02-1.5-2.61-1.7-3.17-1.73-1.35-.14-2.63.79-3.31.79-.69 0-1.74-.77-2.86-.75-1.47.02-2.83.86-3.58 2.17-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.87.69 1.19-.02 1.95-1.08 2.68-2.14.84-1.22 1.19-2.4 1.21-2.46-.03-.01-2.32-.89-2.34-3.53M11.9 4.2c.6-.73 1-1.74.89-2.75-.86.04-1.91.58-2.53 1.3-.56.64-1.04 1.67-.91 2.66.96.07 1.94-.49 2.55-1.21" fill="currentColor"/>
+                </svg>
+                <span>Download on the App Store</span>
+            </a>
+            <p class="store-fine">iPhone or iPad, iOS 17 or newer.</p>
         </div>
 
         <div class="coming-soon-card">
@@ -685,7 +700,7 @@
                     <line x1="32" y1="8" x2="32" y2="40" stroke="#E8B84B" stroke-width="1.5"/>
                 </svg>
                 <h3>DOPE Card, Modernized</h3>
-                <p>Pick your distances, choose clean or detailed, and share a print-ready card built from your rifle, your load and your&nbsp;zero.</p>
+                <p>Pick your distances, show MOA, clicks, or both, and share a card built from your rifle, your load and your zero. Holdover Pro adds print-ready PDFs and cards sized to fit inside your scope&nbsp;cap.</p>
             </div>
 
             <div class="feature-card">
@@ -706,7 +721,7 @@
                     <line x1="16" y1="35" x2="26" y2="35" stroke="#E8B84B" stroke-width="2"/>
                 </svg>
                 <h3>iPhone and iPad</h3>
-                <p>One purchase, both devices. The layout holds a readable column on a 13-inch iPad instead of stretching a phone screen, and it rotates either&nbsp;way.</p>
+                <p>Free on both, and one Holdover Pro purchase unlocks both. The layout holds a readable column on a 13-inch iPad instead of stretching a phone screen, and it rotates either&nbsp;way.</p>
             </div>
 
             <div class="feature-card">
